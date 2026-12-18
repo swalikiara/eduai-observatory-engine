@@ -1,0 +1,110 @@
+[
+  {
+    "scenario": "improvement",
+    "description": "True positive effect, adequately sized groups",
+    "n_per_group": "150/150",
+    "true_effect_in_data": 0.3,
+    "true_effect_caused_by_tool": 0.3,
+    "sims": 1000,
+    "classification_rate": {
+      "improvement": 0.998,
+      "regression": 0.0,
+      "no_measurable_change": 0.0,
+      "insufficient_evidence": 0.002
+    },
+    "mean_estimate": 0.29623180000000016,
+    "interval_coverage_of_data_effect": 0.934,
+    "expected": "improvement",
+    "agreement_with_expected": 0.998
+  },
+  {
+    "scenario": "regression",
+    "description": "True negative effect, adequately sized groups",
+    "n_per_group": "150/150",
+    "true_effect_in_data": -0.3,
+    "true_effect_caused_by_tool": -0.3,
+    "sims": 1000,
+    "classification_rate": {
+      "improvement": 0.0,
+      "regression": 1.0,
+      "no_measurable_change": 0.0,
+      "insufficient_evidence": 0.0
+    },
+    "mean_estimate": -0.30417260000000035,
+    "interval_coverage_of_data_effect": 0.931,
+    "expected": "regression",
+    "agreement_with_expected": 1.0
+  },
+  {
+    "scenario": "negligible_large",
+    "description": "No true effect, very large groups (equivalence can be shown)",
+    "n_per_group": "800/800",
+    "true_effect_in_data": 0.0,
+    "true_effect_caused_by_tool": 0.0,
+    "sims": 1000,
+    "classification_rate": {
+      "improvement": 0.0,
+      "regression": 0.0,
+      "no_measurable_change": 0.961,
+      "insufficient_evidence": 0.039
+    },
+    "mean_estimate": 0.0006244000000000001,
+    "interval_coverage_of_data_effect": 0.954,
+    "expected": "no_measurable_change",
+    "agreement_with_expected": 0.961
+  },
+  {
+    "scenario": "negligible_school_scale",
+    "description": "No true effect, school-scale groups (usually insufficient evidence)",
+    "n_per_group": "150/150",
+    "true_effect_in_data": 0.0,
+    "true_effect_caused_by_tool": 0.0,
+    "sims": 1000,
+    "classification_rate": {
+      "improvement": 0.029,
+      "regression": 0.037,
+      "no_measurable_change": 0.001,
+      "insufficient_evidence": 0.933
+    },
+    "mean_estimate": -0.004039000000000002,
+    "interval_coverage_of_data_effect": 0.934,
+    "expected": null,
+    "agreement_with_expected": null
+  },
+  {
+    "scenario": "underpowered",
+    "description": "Real positive effect but small groups",
+    "n_per_group": "25/25",
+    "true_effect_in_data": 0.3,
+    "true_effect_caused_by_tool": 0.3,
+    "sims": 1000,
+    "classification_rate": {
+      "improvement": 0.594,
+      "regression": 0.0,
+      "no_measurable_change": 0.0,
+      "insufficient_evidence": 0.406
+    },
+    "mean_estimate": 0.30945020000000006,
+    "interval_coverage_of_data_effect": 0.926,
+    "expected": "insufficient_evidence",
+    "agreement_with_expected": 0.406
+  },
+  {
+    "scenario": "confounded",
+    "description": "No true effect, but AI group had unrelated extra growth (KNOWN LIMITATION)",
+    "n_per_group": "150/150",
+    "true_effect_in_data": 0.3,
+    "true_effect_caused_by_tool": 0.0,
+    "sims": 1000,
+    "classification_rate": {
+      "improvement": 0.998,
+      "regression": 0.0,
+      "no_measurable_change": 0.0,
+      "insufficient_evidence": 0.002
+    },
+    "mean_estimate": 0.29623180000000016,
+    "interval_coverage_of_data_effect": 0.934,
+    "expected": null,
+    "agreement_with_expected": null
+  }
+]
